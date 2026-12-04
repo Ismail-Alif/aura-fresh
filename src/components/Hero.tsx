@@ -84,7 +84,7 @@ export const Hero: React.FC<HeroProps> = ({ onOrderClick, onExploreScience }) =>
               </div>
               <div className="flex items-center gap-1.5">
                 <RefreshCw className="w-4 h-4 text-emerald-600" />
-                <span>টানা ৪-৬ মাস কার্যকর</span>
+                <span>টানা ১ বছর কার্যকর</span>
               </div>
             </div>
 
@@ -149,7 +149,7 @@ export const Hero: React.FC<HeroProps> = ({ onOrderClick, onExploreScience }) =>
 
                 {/* Bottom Strip */}
                 <div className="bg-emerald-900/40 border border-emerald-500/30 rounded-xl p-2.5 sm:p-3 flex items-center justify-between text-xs">
-                  <span className="text-emerald-300 font-semibold">কার্যকাল: ৩ থেকে ৬ মাস</span>
+                  <span className="text-emerald-300 font-semibold">কার্যকাল: ১ বছর</span>
                   <span className="text-slate-300">১০০% প্রাকৃতিক সুরক্ষা</span>
                 </div>
               </div>

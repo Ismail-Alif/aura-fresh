@@ -22,20 +22,20 @@ export const RoomAdvisor: React.FC<RoomAdvisorProps> = ({ onSelectPackage }) => 
 
   // Logic to determine best package
   let recommendedId = "pro-multi-room-500g";
-  let estimatedLife = "৪ থেকে ৫ মাস";
+  let estimatedLife = "১ বছর";
   let reason = "একটি ৫০০ গ্রাম বক্স রুমের চারপাশের গন্ধ ও আর্দ্রতা সম্পূর্ণ চুষে নেওয়ার জন্য আদর্শ।";
 
   if (selectedSpace === "shoes") {
     recommendedId = "shoe-closet-pack-200g";
-    estimatedLife = "৩ থেকে ৪ মাস";
+    estimatedLife = "১ বছর";
     reason = "জুতার জন্য ১০০ গ্রাম করে ২টি আলাদা পাউচ সরাসরি জুতার ভেতরে গুঁজে দেওয়ার জন্য সবচেয়ে সুবিধাজনক।";
   } else if (selectedSpace === "kitchen" && intensity === "high") {
     recommendedId = "mega-family-bundle-1000g";
-    estimatedLife = "৫ থেকে ৬ মাস";
+    estimatedLife = "১ বছর";
     reason = "রান্নাঘরের ভারী অর্গানোসালফার ও তেলের কড়া গন্ধ পুরোপুরি নিউট্রিলাইজ করতে ডুয়াল বক্স সেট সবচেয়ে কার্যকর।";
   } else if (selectedSpace === "fridge") {
     recommendedId = "shoe-closet-pack-200g";
-    estimatedLife = "৪ থেকে ৬ মাস";
+    estimatedLife = "১ বছর";
     reason = "ফ্রিজের সেলফে একটি ১০০ গ্রামের পাউচ রেখে দিলেই মাছ-মাংসের কাঁচা গন্ধ অন্য খাবারে ছড়াবে না।";
   }
 
