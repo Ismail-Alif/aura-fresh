@@ -44,10 +44,10 @@ export const SITE_CONFIG = {
   products: [
     {
       id: "pro-multi-room-500g",
-      name: "AuraFresh Pro Multi-Room (500g)",
-      bnTitle: "প্রো মাল্টি-রুম বক্স (৫০০ গ্রাম)",
-      weight: "500g (হাফ কেজি)",
-      subtitle: "বেডরুম, বাথরুম, রান্নাঘর, ফ্রিজ ও জুতার দুর্গন্ধ পুরোপুরি দূর করতে",
+      name: "Single Room Kitchen Pack (500g)",
+      bnTitle: "Single Room Kitchen Pack (৫০০ গ্রাম)",
+      weight: "500g (১টি বক্স)",
+      subtitle: "বেডরুম, রান্নাঘর, ফ্রিজ বা জুতার র‍্যাক—যেকোনো ১টি জায়গার জন্য",
       price: 999,
       originalPrice: 1450,
       badge: "🔥 ধামাকা অফার",
@@ -66,10 +66,10 @@ export const SITE_CONFIG = {
     },
     {
       id: "mega-family-bundle-1000g",
-      name: "AuraFresh Mega Family Bundle (1000g)",
-      bnTitle: "মেগা ফ্যামিলি কম্বো (১ কেজি / ২টি বক্স)",
+      name: "Double Room Saver Pack (1000g)",
+      bnTitle: "Double Room Saver Pack (১ কেজি / ২টি)",
       weight: "1000g (500g x 2)",
-      subtitle: "পুরো বাড়ির ফ্রেশ বাতাসের জন্য ২ বক্সের কম্বো প্যাক",
+      subtitle: "বেডরুম ও রান্নাঘরসহ ২টি জায়গার জন্য ডাবল সেভার প্যাক",
       price: 1949,
       originalPrice: 2900,
       badge: "⭐ ৫০৳ কম্বো ডিসকাউন্ট",
@@ -87,10 +87,10 @@ export const SITE_CONFIG = {
     },
     {
       id: "whole-home-trio-1500g",
-      name: "AuraFresh Whole-Home Trio (1500g)",
-      bnTitle: "কমপ্লিট হোম ট্রিও প্যাক (১.৫ কেজি / ৩টি বক্স)",
+      name: "Home, Kitchen & Car Complete Set (1500g)",
+      bnTitle: "Home, Kitchen & Car Complete Set (১.৫ কেজি / ৩টি)",
       weight: "1500g (500g x 3)",
-      subtitle: "পুরো বাড়ি, রান্নাঘর, ফ্রিজ ও আলমারির জন্য ৩ বক্সের স্পেশাল প্যাক",
+      subtitle: "পুরো বাড়ি, রান্নাঘর, ফ্রিজ ও গাড়ির জন্য ৩ বক্সের কমপ্লিট সেট",
       price: 2899,
       originalPrice: 4350,
       badge: "🏆 ১০০৳ মেগা সেভার • ৩ বক্স",
@@ -99,9 +99,9 @@ export const SITE_CONFIG = {
       giftText: "🚚 দ্রুততম হোম ডেলিভারি ও ক্যাশ অন ডেলিভারি",
       features: [
         "৫০০ গ্রাম করে মোট ৩টি পূর্ণাঙ্গ প্রিমিয়াম এয়ার পিউরিফায়ার বক্স",
-        "বেডরুম, রান্নাঘর, ফ্রিজ ও আলমারি—সব জায়গা একসাথে কাভার করে",
+        "বেডরুম, রান্নাঘর, ফ্রিজ ও গাড়ির ভেতর—সব জায়গা একসাথে কাভার করে",
         "৩টি একসাথে নেওয়ায় সিঙ্গেল দামের চেয়ে সরাসরি ~৳১০০ ডিসকাউন্ট",
-        "টানা ১ বছর পর্যন্ত পুরো বাড়ি রাখে নিরাপদ ও গন্ধমুক্ত",
+        "টানা ১ বছর পর্যন্ত পুরো বাড়ি ও গাড়ি রাখে নিরাপদ ও গন্ধমুক্ত",
         "ক্যাশ অন ডেলিভারিতে চেক করে মূল্য পরিশোধ",
         "দ্রুততম হোম ডেলিভারি (ঢাকা ৬০৳, ঢাকার বাইরে ৮০৳)"
       ]

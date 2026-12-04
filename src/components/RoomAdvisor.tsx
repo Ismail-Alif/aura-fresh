@@ -25,10 +25,10 @@ export const RoomAdvisor: React.FC<RoomAdvisorProps> = ({ onSelectPackage }) => 
   let estimatedLife = "১ বছর";
   let reason = "একটি ৫০০ গ্রাম বক্স রুমের চারপাশের গন্ধ ও আর্দ্রতা সম্পূর্ণ চুষে নেওয়ার জন্য আদর্শ।";
 
-  if (selectedSpace === "bedroom" && intensity === "high") {
+  if ((selectedSpace === "bedroom" || selectedSpace === "car") && intensity === "high") {
     recommendedId = "whole-home-trio-1500g";
     estimatedLife = "১ বছর";
-    reason = "পুরো ফ্ল্যাটের বেডরুম, ড্রয়িং ও বাথরুম একসাথে গন্ধমুক্ত রাখতে ৩টি ৫০০ গ্রাম বক্সের ট্রিও প্যাকটি সেরা (৳১০০ সাশ্রয়)।";
+    reason = "পুরো বাসা, রান্নাঘর ও গাড়ি একসাথে গন্ধমুক্ত রাখতে ৩টি ৫০০ গ্রাম বক্সের Home, Kitchen & Car Complete Set প্যাকটি সেরা (৳১০০ সাশ্রয়)।";
   } else if (selectedSpace === "shoes") {
     recommendedId = "pro-multi-room-500g";
     estimatedLife = "১ বছর";
@@ -36,7 +36,7 @@ export const RoomAdvisor: React.FC<RoomAdvisorProps> = ({ onSelectPackage }) => 
   } else if (selectedSpace === "kitchen" && intensity === "high") {
     recommendedId = "mega-family-bundle-1000g";
     estimatedLife = "১ বছর";
-    reason = "রান্নাঘরের ভারী অর্গানোসালফার ও তেলের কড়া গন্ধ পুরোপুরি নিউট্রিলাইজ করতে ২ বক্সের মেগা কম্বো সবচেয়ে কার্যকর।";
+    reason = "রান্নাঘরের ভারী অর্গানোসালফার ও তেলের কড়া গন্ধ পুরোপুরি নিউট্রিলাইজ করতে ২ বক্সের Double Room Saver Pack সবচেয়ে কার্যকর।";
   } else if (selectedSpace === "fridge") {
     recommendedId = "pro-multi-room-500g";
     estimatedLife = "১ বছর";
