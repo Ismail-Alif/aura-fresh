@@ -1,0 +1,86 @@
+<script>
+  import { ShieldCheck, Truck, CheckCircle2 } from "lucide-svelte";
+  import { SITE_CONFIG } from "../lib/site";
+
+  const currentYear = new Date().getFullYear();
+</script>
+
+<footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-10">
+
+      <!-- Brand Info -->
+      <div class="md:col-span-2 space-y-4">
+        <div class="flex items-center gap-2.5">
+          <div class="w-10 h-10 rounded-2xl bg-emerald-950 border border-emerald-500/50 flex items-center justify-center p-1.5 shadow-md shrink-0">
+            <svg viewBox="0 0 84 84" class="w-full h-full">
+              <circle cx="42" cy="42" r="36" fill="none" stroke="#10b981" stroke-width="5.5" stroke-dasharray="180 35" stroke-linecap="round"/>
+              <path d="M 42 20 C 54 32, 56 48, 42 60 C 28 48, 30 32, 42 20 Z" fill="#10b981"/>
+              <path d="M 42 27 L 42 54" stroke="#022c22" stroke-width="2.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="text-xl font-black text-white font-sans">
+            Aura<span class="text-emerald-400">Fresh</span>
+          </span>
+        </div>
+        <p class="text-xs text-slate-400 leading-relaxed max-w-sm">
+          উন্নত ডুয়াল অ্যাকশন প্রযুক্তির পরিবেশবান্ধব ও স্বাস্থ্যকর প্রাকৃতিক বায়ু সুরক্ষা সমাধান। আপনার পুরো বাড়ি ও পরিবারকে রাখুন সবসময় ফ্রেশ, নিরাপদ ও ক্ষতিকর গন্ধমুক্ত।
+        </p>
+        <div class="flex items-center gap-2 text-xs text-emerald-400 font-semibold">
+          <ShieldCheck class="w-4 h-4" />
+          <span>১০০% রাসায়নিক মুক্ত ও প্রাকৃতিক ফর্মুলা</span>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="space-y-3">
+        <h4 class="text-xs font-bold uppercase text-white tracking-wider">দ্রুত লিংক</h4>
+        <ul class="space-y-2 text-xs">
+          <li>
+            <a href="#features" class="hover:text-white transition-colors">কোন কোন গন্ধে কার্যকর</a>
+          </li>
+          <li>
+            <a href="#science" class="hover:text-white transition-colors">পেছনের বিজ্ঞান ও ডুয়াল অ্যাকশন</a>
+          </li>
+          <li>
+            <a href="#advisor" class="hover:text-white transition-colors">রুম সাইজ ক্যালকুলেটর</a>
+          </li>
+          <li>
+            <a href="#pricing" class="hover:text-white transition-colors">প্যাকেজ ও অফার মূল্য</a>
+          </li>
+          <li>
+            <a href="#faq" class="hover:text-white transition-colors">সাধারণ জিজ্ঞাসা (FAQ)</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Delivery & Ordering Info -->
+      <div class="space-y-3">
+        <h4 class="text-xs font-bold uppercase text-white tracking-wider">ডেলিভারি ও নিশ্চয়তা</h4>
+        <div class="space-y-2.5 text-xs text-slate-300">
+          <div class="flex items-center gap-2">
+            <Truck class="w-4 h-4 text-emerald-400 shrink-0" />
+            <span>সারাদেশে নির্ভরযোগ্য হোম ডেলিভারি</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <CheckCircle2 class="w-4 h-4 text-emerald-400 shrink-0" />
+            <span>১০০% ক্যাশ অন ডেলিভারি সুবিধা</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <ShieldCheck class="w-4 h-4 text-emerald-400 shrink-0" />
+            <span>পণ্য হাতে পেয়ে চেক করে মূল্য পরিশোধ</span>
+          </div>
+          <p class="text-[11px] text-slate-500 pt-1">
+            অর্ডার কনফার্ম করার পর দ্রুততম সময়ে আপনার ঠিকানায় পার্সেল পৌঁছে দেওয়া হবে।
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="pt-8 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4">
+      <p>© {currentYear} {SITE_CONFIG.brandName}. All Rights Reserved.</p>
+      <p class="text-[11px] text-slate-400">Pure Air for Healthier Homes in Bangladesh</p>
+    </div>
+  </div>
+</footer>

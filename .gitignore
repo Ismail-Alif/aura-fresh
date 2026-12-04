@@ -48,3 +48,6 @@ next-env.d.ts
 /public/kmno4_*.jpg
 /public/mobile_screenshot.jpg
 /public/aurafresh_ad_thumbnail.jpg
+
+# vite build
+/dist
