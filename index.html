@@ -22,9 +22,109 @@
     <link rel="icon" type="image/svg+xml" href="/icon.svg" />
     <link rel="preload" as="font" type="font/woff2" href="/fonts/solaimanlipi-normal.woff2" crossorigin />
     <link rel="preload" as="font" type="font/woff2" href="/fonts/solaimanlipi-bold.woff2" crossorigin />
+    <script>
+      if (location.pathname.indexOf("/dashboard") === 0) {
+        document.documentElement.classList.add("af-dash");
+      }
+    </script>
+    <style>
+      .af-shell-wrap{min-height:100vh;background:#f8fafc;color:#0f172a;font-family:'SolaimanLipi','Hind Siliguri',system-ui,-apple-system,sans-serif}
+      .af-topbar{position:fixed;top:0;left:0;height:3px;width:72%;z-index:9999;background:linear-gradient(90deg,#10b981,#14b8a6,#34d399);border-radius:0 99px 99px 0;animation:af-bar 1.3s ease-in-out infinite}
+      .af-dash-shell{display:none;min-height:100vh;background:#0d111d;color:#94a3b8;align-items:center;justify-content:center;flex-direction:column;gap:12px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px}
+      .af-dash .af-landing-shell{display:none}
+      .af-dash .af-dash-shell{display:flex}
+      .af-spin{width:15px;height:15px;border:2px solid rgba(16,185,129,.25);border-top-color:#059669;border-radius:50%;animation:af-rot .7s linear infinite;flex-shrink:0}
+      .af-dash-spin{width:30px;height:30px;border:3px solid rgba(16,185,129,.2);border-top-color:#10b981;border-radius:50%;animation:af-rot .75s linear infinite}
+      .af-ann{background:#020617;color:#e2e8f0;padding:8px 12px;font-size:11px;text-align:center;border-bottom:1px solid #1e293b}
+      .af-ann b{color:#fbbf24}
+      .af-nav{background:#fff;border-bottom:1px solid #e2e8f0;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;max-width:1280px;margin:0 auto}
+      .af-nav-bg{background:#fff;border-bottom:1px solid #e2e8f0}
+      .af-brand{display:flex;align-items:center;gap:10px}
+      .af-logo-box{width:40px;height:40px;border-radius:14px;background:#022c22;border:1px solid rgba(16,185,129,.45);display:flex;align-items:center;justify-content:center;padding:6px;box-sizing:border-box}
+      .af-brand-name{font-size:21px;font-weight:900;letter-spacing:-.02em;color:#0f172a}
+      .af-brand-name span{color:#059669}
+      .af-status-pill{display:inline-flex;align-items:center;gap:7px;background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;font-size:11px;font-weight:700;padding:6px 11px;border-radius:999px}
+      .af-hero{max-width:1280px;margin:0 auto;padding:28px 16px 48px;text-align:center}
+      .af-pill{display:inline-flex;align-items:center;gap:6px;background:#d1fae5;border:1px solid #6ee7b7;color:#064e3b;font-size:12px;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+      .af-h1{font-size:clamp(24px,4.5vw,44px);font-weight:900;line-height:1.24;color:#0f172a;margin:0 auto 14px;max-width:780px}
+      .af-h1 span{color:#047857}
+      .af-sub{font-size:14px;color:#475569;max-width:600px;margin:0 auto 22px;line-height:1.6}
+      .af-skel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:560px;margin:0 auto 22px}
+      .af-skel{background:linear-gradient(90deg,#e2e8f0 25%,#f1f5f9 50%,#e2e8f0 75%);background-size:200% 100%;animation:af-shim 1.2s infinite;border-radius:12px}
+      .af-skel-chip{height:48px}
+      .af-skel-cta{height:50px;max-width:300px;margin:0 auto 24px;border-radius:16px;background:linear-gradient(90deg,#059669,#0d9488);opacity:.9;display:flex;align-items:center;justify-content:center;gap:8px;color:#fff;font-size:14px;font-weight:800;box-shadow:0 10px 24px -6px rgba(5,150,105,.35)}
+      .af-skel-card{max-width:420px;height:210px;margin:0 auto;border-radius:24px;background:linear-gradient(135deg,#0f172a,#064e3b);padding:20px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;opacity:.92}
+      .af-skel-line{height:48px;border-radius:14px;background:rgba(255,255,255,.08)}
+      @keyframes af-rot{to{transform:rotate(360deg)}}
+      @keyframes af-bar{0%{width:18%}50%{width:78%}100%{width:95%}}
+      @keyframes af-shim{0%{background-position:200% 0}100%{background-position:-200% 0}}
+      @media(min-width:1024px){.af-hero{text-align:left;display:grid;grid-template-columns:7fr 5fr;gap:40px;align-items:center;padding:52px 32px}.af-sub,.af-skel-grid{margin-left:0}.af-skel-cta{margin-left:0}.af-skel-card{width:100%;max-width:none;height:260px}}
+    </style>
   </head>
   <body class="antialiased bg-slate-50 text-slate-900 font-sans">
-    <div id="app"></div>
+    <div id="app">
+      <div class="af-shell-wrap">
+        <div class="af-topbar"></div>
+
+        <!-- Instant Hero Shell + Mini Spinner for Ads Traffic -->
+        <div class="af-landing-shell" aria-busy="true">
+          <div class="af-ann">
+            <b>🔥 স্পেশাল অফার:</b> সীমিত সময়ের ধামাকা অফারে মাত্র ৳৯৯৯ + ক্যাশ অন ডেলিভারি!
+          </div>
+          <div class="af-nav-bg">
+            <div class="af-nav">
+              <div class="af-brand">
+                <div class="af-logo-box">
+                  <svg viewBox="0 0 84 84" width="26" height="26" aria-hidden="true">
+                    <circle cx="42" cy="42" r="36" fill="none" stroke="#10b981" stroke-width="5.5" stroke-dasharray="180 35" stroke-linecap="round" />
+                    <path d="M 42 20 C 54 32, 56 48, 42 60 C 28 48, 30 32, 42 20 Z" fill="#10b981" />
+                    <path d="M 42 27 L 42 54" stroke="#022c22" stroke-width="2.8" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <div class="af-brand-name">Aura<span>Fresh</span></div>
+              </div>
+              <div class="af-status-pill">
+                <span class="af-spin"></span>
+                <span>লোড হচ্ছে...</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="af-hero">
+            <div>
+              <div class="af-pill">✨ কার্বন + পটাশিয়াম পারম্যাঙ্গানেট ডুয়াল বৈজ্ঞানিক ফর্মুলা</div>
+              <h1 class="af-h1">
+                জুতার বাজে গন্ধ, পেঁয়াজের ঝাঁঝ ও ভ্যাপসা স্যাঁতসেঁতে আর্দ্রতা দূর করুন
+                <span>১০০% প্রাকৃতিক ও স্থায়ী উপায়ে</span>
+              </h1>
+              <p class="af-sub">
+                অরাফ্রেশ-এর অ্যাক্টিভেটেড কার্বন বাতাস থেকে আর্দ্রতা শোষণ করে এবং পটাশিয়াম পারম্যাঙ্গানেট সালফার ও দুর্গন্ধের অণু স্থায়ীভাবে ধ্বংস করে।
+              </p>
+              <div class="af-skel-grid">
+                <div class="af-skel af-skel-chip"></div>
+                <div class="af-skel af-skel-chip"></div>
+                <div class="af-skel af-skel-chip"></div>
+              </div>
+              <div class="af-skel-cta">
+                <span class="af-spin" style="border-color:rgba(255,255,255,.35);border-top-color:#fff"></span>
+                <span>পেজ ও অফার প্রস্তুত হচ্ছে...</span>
+              </div>
+            </div>
+            <div class="af-skel-card">
+              <div class="af-skel-line" style="width:45%;height:22px"></div>
+              <div class="af-skel-line"></div>
+              <div class="af-skel-line"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dark Preloader for /dashboard routes -->
+        <div class="af-dash-shell" aria-busy="true">
+          <div class="af-dash-spin"></div>
+          <span>Aura Fresh Dashboard লোড হচ্ছে...</span>
+        </div>
+      </div>
+    </div>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
