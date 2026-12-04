@@ -105,7 +105,7 @@ export const Hero: React.FC<HeroProps> = ({ onOrderClick, onExploreScience }) =>
                   <span className="bg-emerald-500/20 text-emerald-300 text-[11px] sm:text-xs font-bold px-3 py-1 rounded-full border border-emerald-400/30">
                     Dual Active Media Box
                   </span>
-                  <span className="text-xs text-slate-400 font-mono">Net 500g / 200g</span>
+                  <span className="text-xs text-slate-400 font-mono">Net 500g</span>
                 </div>
 
                 {/* Pellets Showcase */}

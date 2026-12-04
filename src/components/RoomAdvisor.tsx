@@ -25,18 +25,22 @@ export const RoomAdvisor: React.FC<RoomAdvisorProps> = ({ onSelectPackage }) => 
   let estimatedLife = "১ বছর";
   let reason = "একটি ৫০০ গ্রাম বক্স রুমের চারপাশের গন্ধ ও আর্দ্রতা সম্পূর্ণ চুষে নেওয়ার জন্য আদর্শ।";
 
-  if (selectedSpace === "shoes") {
-    recommendedId = "shoe-closet-pack-200g";
+  if (selectedSpace === "bedroom" && intensity === "high") {
+    recommendedId = "whole-home-trio-1500g";
     estimatedLife = "১ বছর";
-    reason = "জুতার জন্য ১০০ গ্রাম করে ২টি আলাদা পাউচ সরাসরি জুতার ভেতরে গুঁজে দেওয়ার জন্য সবচেয়ে সুবিধাজনক।";
+    reason = "পুরো ফ্ল্যাটের বেডরুম, ড্রয়িং ও বাথরুম একসাথে গন্ধমুক্ত রাখতে ৩টি ৫০০ গ্রাম বক্সের ট্রিও প্যাকটি সেরা (৳১০০ সাশ্রয়)।";
+  } else if (selectedSpace === "shoes") {
+    recommendedId = "pro-multi-room-500g";
+    estimatedLife = "১ বছর";
+    reason = "জুতার র‍্যাক, আলমারি ও আবদ্ধ ক্যাবিনেটের ঘামের গন্ধ দ্রুত শোষণ করার জন্য একটি ৫০০ গ্রাম বক্সই যথেষ্ট।";
   } else if (selectedSpace === "kitchen" && intensity === "high") {
     recommendedId = "mega-family-bundle-1000g";
     estimatedLife = "১ বছর";
-    reason = "রান্নাঘরের ভারী অর্গানোসালফার ও তেলের কড়া গন্ধ পুরোপুরি নিউট্রিলাইজ করতে ডুয়াল বক্স সেট সবচেয়ে কার্যকর।";
+    reason = "রান্নাঘরের ভারী অর্গানোসালফার ও তেলের কড়া গন্ধ পুরোপুরি নিউট্রিলাইজ করতে ২ বক্সের মেগা কম্বো সবচেয়ে কার্যকর।";
   } else if (selectedSpace === "fridge") {
-    recommendedId = "shoe-closet-pack-200g";
+    recommendedId = "pro-multi-room-500g";
     estimatedLife = "১ বছর";
-    reason = "ফ্রিজের সেলফে একটি ১০০ গ্রামের পাউচ রেখে দিলেই মাছ-মাংসের কাঁচা গন্ধ অন্য খাবারে ছড়াবে না।";
+    reason = "ফ্রিজের সেলফে একটি ৫০০ গ্রামের বক্স রেখে দিলেই মাছ-মাংসের কাঁচা গন্ধ অন্য খাবারে ছড়াবে না।";
   }
 
   const recommendedPackage = SITE_CONFIG.products.find((p) => p.id === recommendedId) || SITE_CONFIG.products[1];
